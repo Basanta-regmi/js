@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ConvertFlow-Funnel Builder</title>
+    <link rel="icon" type="ICO/image" href="./images/favicon.ico">
+
+    <style>
+        * {
+            box-sizing: border-box;
+            padding: 0%;
+            margin: 0%;
+        }
+
+
+        .nav {
+            /* border: 3px solid blue; */
+            display: flex;
+            justify-content: space-around;
+            /* align-items: center; */
+            padding: 4rem;
+            height: 5rem;
+            background-color: #191a1b;
+            /* position: relative; */
+        }
+
+        /* .navbar { */
+        /* border: 3px solid blue; */
+
+        /*  */
+        .navbar>a {
+            text-transform: capitalize;
+            font-family: sans-serif;
+            font-size: 1rem;
+            margin-right: 1.8rem;
+            color: white;
+            text-decoration: none;
+        }
+
+        .button {
+            margin-left: 25rem;
+        }
+
+        .btn {
+            background-color: transparent;
+            border: none;
+            color: whitesmoke;
+            height: 2rem;
+            margin-right: 1rem;
+            /* padding: 1rem; */
+
+
+        }
+
+        .btn1 {
+            margin-right: 2rem;
+        }
+
+        .btn-signup {
+            border: 2px solid white;
+            background-color: transparent;
+            width: 5rem;
+            border-radius: 5px;
+
+
+        }
+
+        .btn {
+            margin-bottom: 3rem;
+        }
+
+
+
+
+        .container {
+            /* border: 3px solid red; */
+            height: 100vh;
+            background-color: #191a1b;
+        }
+
+        .pop-up {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 50%;
+            height: 65%;
+            margin-left: 20rem;
+            pointer-events: none;
+            opacity: 0;
+            transition: all 0.6s;
+            transform: scale(1);
+
+        }
+
+
+        .pop-up-content {
+            /* border: 3px solid red; */
+            width: 90%;
+            color: white;
+            box-shadow: 0 0 20px rgba(0, 71, 255, 0.6), 0 0 60px rgba(0, 0, 0, 0.8);
+            background: linear-gradient(180deg, #0047FF 0%, #000000 100%);
+            height: 100%;
+            padding: 1rem 4rem;
+            font-size: 1.3rem;
+            font-family: sans-serif;
+            text-align: center;
+            border-radius: 5px;
+            position: relative;
+            /* opacity: auto; */
+
+        }
+
+        .show-popup {
+            /* display: flex; */
+            opacity: 1;
+            pointer-events: auto;
+            transition: all 0.5s;
+            transform: scale(0.9);
+          
+
+        }
+
+        .pop-up-content h1 {
+            line-height: 3rem;
+            font-size: 1.4rem;
+        }
+
+        .pop-up-content h3 {
+            margin-top: 1rem;
+            line-height: 4rem;
+            font-size: 2rem;
+        }
+
+        .pop-up-content input {
+            margin-top: 1rem;
+            width: 80%;
+            padding: 1rem;
+            border-radius: 6px;
+            outline: none;
+        }
+
+        .get-started-button {
+            margin-top: 0.4rem;
+            width: 80%;
+            /* height: 1rem; */
+            padding: 0.8rem;
+            border-radius: 6px;
+            font-size: 1.3rem;
+            background-color: #0e3598;
+            color: white;
+            border: none;
+            position: relative;
+        }
+        .get-started-button a{
+            text-decoration: none;
+            color: white;
+            
+        }
+
+        .pop-up-content span {
+            position: absolute;
+            top: 0;
+            right: 3%;
+        }
+
+        .pop-up-content span button {
+            background-color: transparent;
+            border: none;
+            font-size: 1.4rem;
+            color: white;
+        }
+
+        .get-started-button:hover {
+            border: 1px solid white;
+            background-color: #000000;
+
+        }
+
+        .btn:hover{
+            background-color: red;
+        }
+        .btn-close{
+        cursor: pointer;
+        }
+        .btn-close:hover{
+            color: red;
+        }
+        .btn-close:active{
+            color: black;
+        }
+        input:focus{
+            border: 1px solid blue;
+        }
+    </style>
+</head>
+
+
+<body>
+
+    <div class="container">
+        <div class="nav">
+            <div class="navbar">
+                <a href="#" class="navlink">home</a>
+                <a href="#" class="navlink">market place</a>
+                <a href="#" class="navlink">service</a>
+                <a href="#" class="navlink">Contact</a>
+            </div>
+            <div class="button">
+                <button class="btn btn1">Sign in</button>
+                <button class="btn btn-signup">Sign up</button>
+            </div>
+        </div>
+
+
+
+        <div class="pop-up">
+            <div class="pop-up-content">
+                <h1> ConvertFlow</h1>
+                <h3>Get started for free</h3>
+                <p>
+                    Create your free account and start building your first funnel for free. No credit card required.
+                </p>
+                <input type="email" placeholder="Type your email">
+                <br>
+                <button class="get-started-button"><a href="form.page.html">Get started &#x2794</a></button>
+                <span><button class="btn-close">&#x2716</button></span>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        var btnSignup = document.querySelector(".btn-signup");
+        console.log(btnSignup);
+        var popUp = document.querySelector(".pop-up");
+        // console.log(popUp);
+        var btnClose = document.querySelector(".btn-close");
+        // console.log(btnClose);
+        var showPopup = document.querySelector(".show-popup");
+
+        /*   function displayPopup(){
+               popUp.style.display = "flex";
+           }
+   
+           function hidePopup(){
+               popUp.style.display = "none";
+           }
+   
+           btnSignup.onclick = displayPopup ;
+           btnClose.onclick = hidePopup ;
+           */
+        function displayPopup() {
+            popUp.classList.add("show-popup");
+            // console.log("Called");
+        }
+
+        function closePopup() {
+            popUp.classList.remove("show-popup")
+        }
+
+        btnSignup.onclick = displayPopup;
+        btnClose.onclick =closePopup ;
+        
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ConvertFlow</title>
+    <link rel="icon" type="ICO/image" href="./images/favicon.ico">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css  ">
+
+    <style>
+        * {
+            box-sizing: border-box;
+            padding: 0%;
+            margin: 0%;
+        }
+
+        html {
+            font-size: 10px;
+        }
+
+        .container {
+            height: 100vh;
+            width: 100vw;
+            background: linear-gradient(135deg, #000000, #2e0c5e);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .form {
+            /* border: 2px solid red; */
+            height: 46rem;
+            width: 43rem;
+            border-radius: 5px;
+            background-color: #FFFFFF;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+            padding: 1rem;
+            text-align: center;
+            font-size: 1.8rem;
+            font-family: sans-serif;
+        
+           
+
+        }
+
+        .form h1 {
+            font-size: 2.5rem;
+            font-family: sans-serif;
+            margin-top: 3rem;
+        }
+
+        .form input {
+            width: 33rem;
+            height: 4.5rem;
+            margin-top: 2.5rem;
+            padding: 1rem;
+            border-radius: 4px;
+            border: 1px solid #ddd;
+            outline: blue;
+            font-family: sans-serif;
+            font-size: 1.5rem
+        }
+
+
+
+        .create-pass {
+            margin-top: 1.5rem;
+            width: 80%;
+            height: 5.4rem;
+            padding: 0.8rem;
+            border-radius: 6px;
+            font-size: 1.3rem;
+            background-color: black;
+            color: white;
+            border: none;
+            font-size: 1.5rem;
+            font-weight: 200;
+        }
+
+        .create-pass a {
+            text-decoration: none;
+            color: white;
+
+        }
+
+        .form h6 {
+            color: rgb(109, 103, 103);
+            font-weight: 100;
+            margin-top: 2rem;
+        }
+
+        .link {
+            width: 33rem;
+            border: 1px solid black;
+            background-color: white;
+            height: 3.5rem;
+            border-radius: 5px;
+            margin-top: 1rem;
+            /* text-decoration: no; */
+        }
+
+        .link a {
+            text-decoration: none;
+            color: black;
+        }
+
+        .fa-solid {
+            margin-right: 1rem;
+        }
+
+        .fa-brands {
+            margin-right: 1rem;
+        }
+
+        .form p {
+            font-size: 1.3rem;
+            margin-top: 2rem;
+            color: #716a6a;
+        }
+
+        .form p a {
+            color: rgb(26, 25, 25);
+        }
+
+        .p2 {
+            font-size: 7px;
+
+        }
+
+        .container-fomwala {
+            height: 100vh;
+            width: 100vw;
+            background: linear-gradient(135deg, #000000, #2e0c5e);
+            /* display: ""; */
+            justify-content: center;
+            align-items: center;
+            display:none;
+            transition: all 9s;
+            transform: scale(1);
+           
+        }
+
+        .form2 {
+            /* border: 2px solid red; */
+           
+            height:47rem;
+            width: 43rem;
+            border-radius: 5px;
+            background-color: #FFFFFF;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+            padding: 1rem;
+            text-align: center;
+            font-size: 1.8rem;
+            font-family: sans-serif;
+            
+        }
+
+        
+        
+
+        .form2 h1 {
+            font-size: 2.5rem;
+            font-family: sans-serif;
+            margin-top: 4rem;
+            margin-bottom: 1rem;
+        }
+
+        .form2 input {
+            width: 33rem;
+            height: 4.5rem;
+            margin-top: 2.5rem;
+            padding: 1rem;
+            border-radius: 4px;
+            border: 1px solid #ddd;
+            outline: blue;
+            font-family: sans-serif;
+            font-size: 1.5rem
+        }
+
+        .form input:focus {
+            border: 1px solid blue;
+        }
+
+        .form2 button {
+            width: 33rem;
+            /* border: 1px solid black; */
+            background-color: black;
+            color: white;
+            height: 4.5rem;
+            border-radius: 5px;
+            margin-top: 2rem;
+        }
+
+        .form2 p {
+
+            font-size: 1.3rem;
+            margin-top: 2rem;
+            color: #716a6a;
+        }
+
+        .form2 {
+
+            font-size: 6px;
+        }
+
+        .form2 p a {
+            color: rgb(26, 25, 25);
+        }
+
+        .eye {
+            border: 1px solid #ddd;
+            width: 33rem;
+            height: 5rem;
+            margin-left: 3.7rem;
+            border-radius: 5px;
+            margin-top: 1rem;
+            /* margin-bottom: 4rem; */
+            /* margin-top: 4; */
+            /* padding: 2rem; */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .eye input {
+            /* border: 1px solid black; */
+            border: none;
+            margin-bottom: 2.5rem;
+            margin-right: 2rem;
+            width: 98%;
+            height: 100%
+        }
+
+        .fa-solid {
+            font-size: 1.8rem;
+            /* margin-right: 5rem; */
+            /* height: ; */
+        }
+
+        
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="form">
+            <h1>
+                Create your free account
+            </h1>
+
+            <form>
+                <input type="email" placeholder="name@work-email.com">
+            </form>
+            <button class="create-pass btn-12"><a href="#">Create password &#x2794</a></button>
+            <br>
+            <h6>OR</h6>
+            <button class="link"> <a href="#">
+                    <i class="fa-brands fa-google"></i>Log in with Google</a> </button>
+            <br>
+            <button class="link"> <a href="#">
+                    <i class="fa-solid fa-shield"></i>Get log in Link</a> </button>
+
+            <p>Already have an account? <a href="#">Log in</a></p>
+            <p class="p2">By clicking to continue, you agree to the <a href="#">terms of service </a>and <a
+                    href="#">privacy policy.</a></p>
+        </div>
+    </div>
+
+    <div class="container-fomwala">
+        <div class="form2">
+            <form>
+                <h1>
+                    Let's secure your account
+                </h1>
+                <input type="text" placeholder="Website domain name"> <br>
+
+                <div class="eye"> <input type="password" class="input-password" placeholder="password">
+                    <i class="fa-solid fa-eye-slash"></i>
+                </div>
+                <div class="eye"> <input type="password" class="input-pass" placeholder="password conformation">
+                    <i class="fa-solid fa-eye-slash"></i>
+                </div>
+            </form>
+            <button>Create your account &#x2794</button>
+            
+            <br>
+            <p>
+                Already have an account? <a href="#">Log in</a>
+            </p>
+
+            <p class="p2">
+                By clicking to continue, you agree to the <a href="#">terms of service </a>and <a href="#">privacy
+                    policy.</a>
+            </p>
+        </div>
+    </div>
+
+    <script>
+        var inputPassword = document.querySelector(".input-password")
+        var eyeBtn =document.querySelectorAll(".fa-solid")
+        var inputPass = document.querySelector(".input-pass")
+        console.log(eyeBtn)
+        console.log(inputPassword.type)
+
+        function toggleEye() {
+           if(inputPassword.type == "password"){
+            inputPassword.type ="text";
+            eyeBtn[1].classList.remove("fa-eye-slash");
+            eyeBtn[1].classList.add("fa-eye");
+           }else{
+            inputPassword.type ="password"
+            eyeBtn[1].classList.add("fa-eye-slash");
+            eyeBtn[1].classList.remove("fa-eye");
+           }
+        }
+
+        function toggleeye() {
+           if(inputPassword.type == "password"){
+            inputPassword.type ="text";
+            eyeBtn[2].classList.remove("fa-eye-slash");
+            eyeBtn[2].classList.add("fa-eye");
+           }else{
+            inputPassword.type ="password"
+            eyeBtn[2].classList.add("fa-eye-slash");
+            eyeBtn[2].classList.remove("fa-eye");
+           }
+        }
+
+        eyeBtn[2].onclick = toggleeye;
+        eyeBtn[1].onclick = toggleEye;
+        
+
+        var button = document.querySelector(".btn-12")
+        console.log(button);
+        var popUp =document.getElementsByClassName("container-fomwala")
+        console.log(popUp)
+        var formClose = document.querySelector(".container")
+        console.log(formClose)
+
+        function displayPopup(){
+            popUp[0].style.display ="flex" ;
+
+            formClose.style.display ="none" ;
+
+        }
+        button.onclick = displayPopup ;
+        
+        
+       
+       
+
+        
+      
+
+       
+</script>
+    
+
+</body>
+
+</html>
